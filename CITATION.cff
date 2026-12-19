@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this vocabulary, please cite it as below."
+type: dataset
+title: "LabGiant Technique Vocabulary: a bilingual (English-French) controlled vocabulary of laboratory techniques"
+version: 1.0.0
+doi: 10.5281/zenodo.25427548
+license: CC-BY-4.0
+url: "https://labgiant.com/techniques"
+repository-code: "https://github.com/Lab-Giant/technique-vocabulary"
+authors:
+  - family-names: Li
+    given-names: Chen
+    affiliation: LabGiant
+    orcid: "https://orcid.org/0000-0002-1560-7556"
+  - family-names: Wu
+    given-names: Andrew
+    affiliation: LabGiant
+  - family-names: Gu
+    given-names: David
+    affiliation: LabGiant
+keywords:
+  - controlled vocabulary
+  - laboratory techniques
+  - research infrastructure
+  - core facilities
+  - shared instrumentation
+  - bilingual
+  - French
+  - MeSH
+  - CHMO
+references:
+  - type: data
+    title: "Medical Subject Headings (MeSH)"
+    authors:
+      - name: "U.S. National Library of Medicine"
+    url: "https://www.nlm.nih.gov/mesh/"
+  - type: data
+    title: "Chemical Methods Ontology (CHMO)"
+    authors:
+      - name: "Royal Society of Chemistry"
+    url: "https://github.com/rsc-ontologies/rsc-cmo"
+    license: CC-BY-4.0
